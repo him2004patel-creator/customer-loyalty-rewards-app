@@ -1,0 +1,4 @@
+<?php require 'config/init.php';require 'includes/header.php';?>
+<section class="hero"><p class="muted">FACTORY CUSTOMER LOYALTY PROGRAMME</p><h1>Every box brings you closer to a reward.</h1><p>Register, enter the unique code inside your product box, earn points and redeem rewards.</p><a class="btn" href="register.php">Create account</a> <a class="btn secondary" href="login.php">Customer login</a></section>
+<div class="grid"><section class="card"><h2>1. Buy</h2><p>Purchase a participating product.</p></section><section class="card"><h2>2. Verify</h2><p>Enter the one-time code printed inside the box.</p></section><section class="card"><h2>3. Earn</h2><p>Collect points and exchange them for rewards.</p></section></div>
+<p class="muted">Academic prototype: a hidden box code is used as proof of possession of product packaging, not independent proof of a retail transaction.</p><?php require 'includes/footer.php';?>

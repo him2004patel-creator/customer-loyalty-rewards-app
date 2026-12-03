@@ -1,0 +1,1 @@
+</main><footer>BoxBonus · MCA academic prototype</footer></body></html>
